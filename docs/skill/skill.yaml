@@ -1,0 +1,8 @@
+name: "kindle_library_organization"
+title: "Kindle Library Organization"
+description: "Organize a large Amazon Kindle library into category collections safely, including a user-run Tampermonkey userscript over a paginated library when the site refuses agent access."
+category: "Work and knowledge"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
