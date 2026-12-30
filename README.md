@@ -19,9 +19,9 @@ A Amazon não permite acesso de agentes de IA à conta, então o trabalho é div
 
 ## Estado
 
-- 21 das 24 coleções confirmadas com as contagens esperadas.
-- Suspense e mistério, Fantasia e Romance aguardando sincronização/verificação (inclusões acima de 400 livros).
-- Coleções de letras ainda intactas; a limpeza delas é a etapa final, depois da verificação completa.
+- Todas as 24 coleções confirmadas com as contagens esperadas (3.822 lugares em coleções para 2.657 livros).
+- Inclusões acima de 400 livros de uma vez não gravam na Amazon, mesmo com confirmação verde; a versão 2.0 do script faz coleções grandes em pedaços de até ~250 livros por confirmação.
+- Coleções alfabéticas (LETRA A-Z e NÚMEROS) excluídas ao final, com os livros preservados nas categorias.
 
 ## Categorias
 
